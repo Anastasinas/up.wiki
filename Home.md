@@ -1,1 +1,5 @@
-Welcome to the up wiki!
+Я Анастасия, студентка первого курса, привет! 
+![Anastasinas](https://pp.userapi.com/c636521/v636521781/255f9/-BPgRLESJJ0.jpg)
+
+Лабораторная работа - "Енисейские окна"
+https://anastasinas.github.io/up/indu_site/index.htm
