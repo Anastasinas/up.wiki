@@ -3,3 +3,7 @@
 
 Лабораторная работа - "Енисейские окна"
 https://anastasinas.github.io/up/indu_site/index.htm
+
+Лабораторная работа - "Китайская лапша 34"
+https://anastasinas.github.io/up/lec32/index.htm
+
