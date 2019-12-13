@@ -7,3 +7,6 @@ https://anastasinas.github.io/up/indu_site/index.html
 Лабораторная работа - "Китайская лапша 34"
 https://anastasinas.github.io/up/lec32/index.html
 
+Лабораторная работа - "Китайская лапша 39"
+https://anastasinas.github.io/up/lec35/index.html
+
